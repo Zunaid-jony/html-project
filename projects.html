@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Technic Construction Company Ltd | Projects</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+  <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+
+    <title>Technic Construction Company Ltd</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arizonia&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@100;200;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="css/animate.css" />
+
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css" />
+    <link rel="stylesheet" href="css/jquery.timepicker.css" />
+
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    body {
+      background:#f2f8fa;
+      font-family:'Lato', sans-serif;
+    }
+
+    /* ===== PROJECT CARD (SAME DESIGN) ===== */
+    .project-card {
+      background:#fff;
+      border:1px solid #e6e6e6;
+      border-radius:6px;
+      padding:30px;
+      height:100%;
+    }
+
+    .project-card-inner {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:30px;
+    }
+
+    .project-category {
+      font-family:'Bebas Neue';
+      font-size:14px;
+      letter-spacing:1px;
+      margin-bottom:10px;
+      color:#000;
+    }
+
+    .project-title {
+      font-family:'Anton';
+      font-size:36px;
+      line-height:1.1;
+      margin-bottom:15px;
+      color:#000;
+      text-transform:uppercase;
+    }
+
+    .project-desc {
+      font-size:15px;
+      color:#666;
+      max-width:420px;
+      margin-bottom:20px;
+    }
+
+    .project-img {
+      width:260px;
+      border-radius:4px;
+      object-fit:cover;
+    }
+
+    .read-more-btn {
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      background:#0b4fa3;
+      color:#fff;
+      border-radius:30px;
+      padding:8px 14px;
+      font-family:'Bebas Neue';
+      font-size:14px;
+      text-decoration:none;
+    }
+
+    .read-more-btn span {
+      background:#083b7a;
+      padding:6px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .loader {
+      text-align:center;
+      padding:60px;
+      font-size:18px;
+      color:#555;
+    }
+
+    @media (max-width: 768px) {
+      .project-card-inner {
+        flex-direction:column;
+        text-align:left;
+      }
+
+      .project-img {
+        width:100%;
+        margin-top:20px;
+      }
+
+      .project-title {
+        font-size:28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ===== HERO ===== -->
+<!-- <div style="background:#06406d; margin:30px; border-radius:8px;">
+  <div class="container text-white" style="padding:120px 0;">
+    <p style="font-family:'Bebas Neue'; font-size:16px;">
+      HOME <i class="fa-solid fa-chevron-right"></i> PROJECTS
+    </p>
+    <h2 style="font-family:'Anton';">OUR PROJECTS</h2>
+  </div>
+</div> -->
+
+
+ <nav
+      class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light"
+      id="ftco-navbar"
+    >
+      <div class="container">
+        <a class="navbar-brand ml-2" href="index.html"
+          ><img
+            src="/images/logo.png"
+            alt="logo"
+            style="height: 55px; width: auto"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#ftco-nav"
+          aria-controls="ftco-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="oi oi-menu"></span> Menu
+        </button>
+
+        <style>
+          .navbar-nav .nav-item .nav-link {
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff !important;
+            padding-left: 15px;
+            padding-right: 15px;
+          }
+          .ftco-navbar-light .navbar-nav > .nav-item.active > a::after {
+            background-color: #ffffff;
+          }
+          .awake .navbar-nav .nav-item .nav-link {
+            color: #06406d !important;
+          }
+          .awake .navbar-nav > .nav-item.active > a::after {
+            background-color: #0969b2 !important;
+          }
+
+          /* --- 1. Base Dropdown Container Styling --- */
+          .dropdown {
+            position: relative;
+            display: inline-block;
+          }
+
+          .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            margin-top: -5px;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            display: none;
+          }
+
+          .dropdown-item {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            white-space: nowrap;
+          }
+
+          .dropdown-item:hover {
+            background-color: #ddd;
+          }
+
+          /* --- 4. The HOVER EFFECT (This is the key part) --- */
+          .dropdown:hover .dropdown-menu {
+            display: block;
+          }
+
+          .dropdown:hover .nav-link {
+            /* background-color: #555; */
+            color: white;
+          }
+        </style>
+
+        <div class="collapse navbar-collapse" id="ftco-nav">
+          <ul
+            class="navbar-nav ml-auto"
+            style="font-family: &quot;Anton&quot;, sans-serif"
+          >
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">HOME</a>
+            </li>
+            <!-- <li class="nav-item active"><a href="about.html" class="nav-link">ABOUT US</a></li> -->
+            <li class="nav-item dropdown">
+              <a href="#" class="nav-link">ABOUT US</a>
+
+              <div class="dropdown-menu">
+                <a class="dropdown-item" href="about.html">Our History</a>
+                <a class="dropdown-item" href="hse.html"
+                  >Health, Safety & Environment</a
+                >
+                <a class="dropdown-item" href="team.html">Board of Directors</a>
+                <!-- <a class="dropdown-item" href="contact.html">Core Management Team</a> -->
+              </div>
+            </li>
+            <li class="nav-item ">
+              <a href="services.html" class="nav-link">SERVICES</a>
+            </li>
+            <li class="nav-item active">
+              <a href="projects.html" class="nav-link">PROJECTS</a>
+            </li>
+            <li class="nav-item">
+              <a href="media.html" class="nav-link">MEDIA</a>
+            </li>
+            <li class="nav-item">
+              <a href="career.html" class="nav-link">CAREER</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+     <style>
+      .custom-button {
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 19px;
+      }
+
+      .custom-lato {
+        font-family: "Lato", sans-serif;
+        font-size: 16px;
+        color: rgb(90, 90, 90);
+      }
+
+      .service-card {
+        height: 260px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 12px;
+        transition: all 0.35s ease;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+        overflow: hidden;
+      }
+
+      .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+      }
+
+      .service-card .card-img-overlay {
+        background: linear-gradient(
+          to bottom,
+          rgba(0, 0, 0, 0.1),
+          rgba(0, 0, 0, 0.75)
+        );
+        border-radius: 12px;
+      }
+
+      .custom-button {
+        padding: 6px 18px;
+        border-radius: 50px;
+        font-size: 14px;
+      }
+    </style>
+
+    <div
+      style="
+        background-image: url(&quot;images/bg-inner.png&quot;);
+        margin-inline: 5.2%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+      "
+    >
+      <div class="overlay"></div>
+      <div class="container" style="padding-top: 35vh; padding-bottom: 15vh">
+        <p
+          class="text-white"
+          style="
+            font-family: &quot;Bebas Neue&quot;, sans-serif;
+            font-size: 16px;
+          "
+        >
+          HOME <i class="fa-solid fa-chevron-right"></i> ABOUT US
+        </p>
+        <h2 class="text-white project-title">OUR SERVICES</h2>
+      </div>
+    </div>
+
+
+
+
+<!-- ===== PROJECTS ===== -->
+<section class="py-5">
+  <div class="container" style="max-width:1200px;">
+    <div class="row" id="projectContainer">
+      <div class="col-12 loader">Loading projects...</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FIREBASE ===== -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/9.23.0/firebase-app.js";
+  import {
+    getFirestore,
+    collection,
+    getDocs,
+    query,
+    orderBy
+  } from "https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDiL1A9dNl3Biu6egS-B2Z9P00_oyad2BQ",
+    authDomain: "test-project-1775f.firebaseapp.com",
+    projectId: "test-project-1775f",
+    storageBucket: "test-project-1775f.firebasestorage.app",
+    messagingSenderId: "781269248158",
+    appId: "1:781269248158:web:62ad6b49cb5d11c5de338f"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  async function loadProjects() {
+    const container = document.getElementById("projectContainer");
+    container.innerHTML = "";
+
+    const q = query(
+      collection(db, "productsdata"),
+      orderBy("createdAt", "desc")
+    );
+
+    const snapshot = await getDocs(q);
+
+    if (snapshot.empty) {
+      container.innerHTML = "<div class='col-12 text-center'>No projects found</div>";
+      return;
+    }
+
+    snapshot.forEach(doc => {
+      const d = doc.data();
+      const img = d.images?.[0]?.url || "/images/ongoing-project.png";
+
+      container.insertAdjacentHTML("beforeend", `
+        <div class="col-md-6 mb-4">
+          <div class="project-card">
+            <div class="project-card-inner">
+
+              <div>
+                <div class="project-category">
+                  ${d.category || "ELECTRICAL"}
+                </div>
+
+                <div class="project-title">
+                  ${d.title || ""}
+                </div>
+
+                <div class="project-desc">
+                  ${d.description || ""}
+                </div>
+
+                <a href="#" class="read-more-btn">
+                  READ MORE
+                  <span><i class="fa-solid fa-angle-right"></i></span>
+                </a>
+              </div>
+
+              <div>
+                <img src="${img}" class="project-img" alt="Project">
+              </div>
+
+            </div>
+          </div>
+        </div>
+      `);
+    });
+  }
+
+  loadProjects();
+</script>
+<footer
+      class="ftco-footer bg-bottom ftco-no-pt"
+      style="
+        background-image: url(&quot;images/bg-footer.png&quot;);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+      "
+    >
+      <div class="container" style="padding-inline: 150px">
+        <div class="row mb-2">
+          <div class="col-md pt-5">
+            <div class="ftco-footer-widget pt-md-5 mb-4 ml-md-5">
+              <h2
+                class="ftco-heading-2 text-white"
+                style="
+                  font-family: &quot;Anton&quot;, sans-serif;
+                  font-weight: 100;
+                  font-size: 16px;
+                "
+              >
+                DOWNLOADS
+              </h2>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >Quality Management</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >HSE Policy</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >ISO Certificates</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >Technic Portfolio</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >List of Machinery & Equipment</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md pt-5">
+            <div class="ftco-footer-widget pt-md-5 mb-4">
+              <h2
+                class="ftco-heading-2 text-white"
+                style="
+                  font-family: &quot;Anton&quot;, sans-serif;
+                  font-weight: 100;
+                  font-size: 16px;
+                "
+              >
+                QUICK LINKS
+              </h2>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >Media Center</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >Clients</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >Career</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="py-1 d-block custom-lato text-white"
+                    >Recent Articles</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md pt-5">
+            <div class="ftco-footer-widget pt-md-5 mb-4">
+              <h2
+                class="ftco-heading-2 text-white"
+                style="
+                  font-family: &quot;Anton&quot;, sans-serif;
+                  font-weight: 100;
+                  font-size: 16px;
+                "
+              >
+                CONTACT US
+              </h2>
+              <p class="custom-lato text-white">
+                Technic Construction Company Ltd. Head Office: House 221, Road
+                2, DOHS Baridhara, Dhaka 1206
+              </p>
+              <h2
+                class="ftco-heading-2 text-white"
+                style="
+                  font-family: &quot;Anton&quot;, sans-serif;
+                  font-weight: 100;
+                  font-size: 16px;
+                "
+              >
+                FOLLOW US SOCIALS
+              </h2>
+              <ul
+                class="ftco-footer-social list-unstyled float-md-left float-lft"
+              >
+                <li class="ftco-animate">
+                  <a href="#"
+                    ><i class="fa-brands fa-linkedin fa-2x text-white"></i
+                  ></a>
+                </li>
+                <li class="ftco-animate">
+                  <a href="#"
+                    ><i
+                      class="fa-brands fa-square-facebook fa-2x text-white"
+                    ></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="text-center">
+          <img
+            src="/images/logo-2.png"
+            alt="logo"
+            style="height: 60px; width: auto"
+          />
+        </div>
+      </div>
+      <div
+        class="d-flex justify-content-between text-white px-3 py-1 mt-4"
+        style="background-color: black; font-size: 0.8rem"
+      >
+        <div>
+          <a class="text-white" href="#">Terms & Support</a>
+          <a class="ml-3 text-white" href="#">Privacy Policy</a>
+        </div>
+        <div>
+          Design & Developed by
+          <a class="text-white" href="#" target="_blank">Bengal Software</a>
+        </div>
+      </div>
+    </footer>
+
+</body>
+
+</html>

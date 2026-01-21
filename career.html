@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Technic Construction Company Ltd</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	
+	<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Arizonia&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;200;400;700&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+	<link rel="stylesheet" href="css/animate.css">
+	
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+	<link rel="stylesheet" href="css/magnific-popup.css">
+
+	<link rel="stylesheet" href="css/bootstrap-datepicker.css">
+	<link rel="stylesheet" href="css/jquery.timepicker.css">
+
+	
+	<link rel="stylesheet" href="css/flaticon.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background-color: #f2f8fa;">
+	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+		<div class="container">
+			<a class="navbar-brand ml-2" href="index.html"><img src="/images/logo.png" alt="logo" style="height: 55px; width: auto;"></a>
+			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="oi oi-menu"></span> Menu
+			</button>
+
+            <style>
+				.navbar-nav .nav-item .nav-link {
+					font-size: 16px;
+					font-weight: 600;
+					color: #ffffff !important;
+					padding-left: 15px;
+					padding-right: 15px;
+				}
+                .ftco-navbar-light .navbar-nav > .nav-item.active > a::after {
+                    background-color: #ffffff;
+                }
+                .awake .navbar-nav .nav-item .nav-link {
+                    color: #06406d !important; 
+                }
+                .awake .navbar-nav > .nav-item.active > a::after {
+                    background-color: #0969b2 !important;
+                }
+
+/* --- 1. Base Dropdown Container Styling --- */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: -5px;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    display: none; 
+}
+
+.dropdown-item {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    white-space: nowrap;
+}
+
+.dropdown-item:hover {
+    background-color: #ddd;
+}
+
+/* --- 4. The HOVER EFFECT (This is the key part) --- */
+.dropdown:hover .dropdown-menu {
+    display: block; 
+}
+
+.dropdown:hover .nav-link {
+    /* background-color: #555; */
+    color: white;
+}
+
+			</style>
+
+			<div class="collapse navbar-collapse" id="ftco-nav">
+				<ul class="navbar-nav ml-auto" style="font-family: 'Anton', sans-serif;">
+					<li class="nav-item"><a href="index.html" class="nav-link">HOME</a></li>
+					<!-- <li class="nav-item active"><a href="about.html" class="nav-link">ABOUT US</a></li> -->
+					 <li class="nav-item dropdown">
+    <a href="#"  class="nav-link">ABOUT US</a>
+    
+    <div class="dropdown-menu">
+        <a class="dropdown-item" href="about.html">Our History</a>
+        <a class="dropdown-item" href="hse.html">Health, Safety & Environment</a>
+        <a class="dropdown-item" href="team.html">Board of Directors</a>
+        <!-- <a class="dropdown-item" href="contact.html">Core Management Team</a> -->
+    </div>
+</li>
+					<li class="nav-item"><a href="services.html" class="nav-link">SERVICES</a></li>
+					<li class="nav-item"><a href="projects.html" class="nav-link">PROJECTS</a></li>
+					<li class="nav-item"><a href="media.html" class="nav-link">MEDIA</a></li>
+					<li class="nav-item active"><a href="career.html" class="nav-link">CAREER</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+	<!-- END nav -->
+
+	<style>
+		.custom-button {
+			font-family: 'Bebas Neue', sans-serif; font-size: 19px;
+		}
+
+		.custom-lato {
+			font-family: 'Lato', sans-serif; font-size: 16px;
+			color: rgb(90, 90, 90);
+		}
+
+        .career-title {
+            letter-spacing: 1px;
+        }
+
+        .career-subtext {
+            color: #555;
+            max-width: 650px;
+            margin: auto;
+            font-size: 15px;
+        }
+
+        .career-card {
+            background: #ffffff;
+            border-radius: 14px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+            transition: all 0.35s ease;
+        }
+
+        .career-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 35px rgba(0,0,0,0.12);
+        }
+
+        .job-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #012f54;
+        }
+
+        .job-badge {
+            background: #06406d;
+            color: white;
+            padding: 4px 12px;
+            font-size: 12px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        .job-badge.hse {
+            background: #d9534f;
+        }
+
+        .job-desc {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.5;
+        }
+
+        .career-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #777;
+        }
+
+        .apply-btn {
+            display: inline-block;
+            background: #06406d;
+            color: #fff;
+            padding: 8px 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .apply-btn:hover {
+            background: #012f54;
+        }
+		
+	</style>
+	
+	<div style="background-image: url('images/bg-inner.png'); margin-inline: 5.2%; background-size: cover; background-repeat: no-repeat; background-position: center;">
+		<div class="overlay"></div>
+		<div class="container" style="padding-top: 35vh; padding-bottom: 15vh;">
+			<P class="text-white" style="font-family: 'Bebas Neue', sans-serif; font-size: 16px;">HOME <i class="fa-solid fa-chevron-right"></i> ABOUT US</P>
+            <h2 class="text-white project-title">CAREER</h2>
+		</div>
+	</div>
+
+
+<section class="ftco-section py-5" style="background-color: #f2f8fa;">
+    <div class="container">
+        
+        <!-- Heading -->
+        <div class="text-center mb-5">
+            <h2 class="career-title ftco-animate" style="color:#06406d; font-weight:700;">CAREER OPPORTUNITIES</h2>
+            <p class="career-subtext">Join a team that is shaping the future of engineering, innovation, and infrastructure development.</p>
+        </div>
+
+        <!-- Job Cards -->
+        <div class="row justify-content-center">
+
+            <!-- Job 1 -->
+            <div class="col-md-6 mb-4 ftco-animate">
+                <div class="career-card p-4">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h4 class="job-title">Senior Electrical Engineer</h4>
+                        <!-- <span class="job-badge">Full Time</span> -->
+                    </div>
+
+                    <p class="job-desc mt-2">
+                        Responsible for design, supervision, and commissioning of high-voltage electrical systems and grid substations.
+                    </p>
+
+                    <div class="career-meta mt-3">
+                        <span><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</span>
+                        <span><i class="fa-solid fa-calendar"></i> Deadline: 25 Jan 2025</span>
+                    </div>
+
+                    <a href="#" class="apply-btn mt-3">VIEW DETAILS →</a>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="col-md-6 mb-4 ftco-animate">
+                <div class="career-card p-4">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h4 class="job-title">Project Coordinator</h4>
+                        <!-- <span class="job-badge">Contract</span> -->
+                    </div>
+
+                    <p class="job-desc mt-2">
+                        Assist in managing electrical and civil engineering projects, documentation, and on-site coordination.
+                    </p>
+
+                    <div class="career-meta mt-3">
+                        <span><i class="fa-solid fa-location-dot"></i> Chattogram, Bangladesh</span>
+                        <span><i class="fa-solid fa-calendar"></i> Deadline: 10 Feb 2025</span>
+                    </div>
+                    
+                    <a href="#" class="apply-btn mt-3">VIEW DETAILS →</a>
+                </div>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="col-md-6 mb-4 ftco-animate">
+                <div class="career-card p-4">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h4 class="job-title">Mechanical Supervisor</h4>
+                        <!-- <span class="job-badge">Full Time</span> -->
+                    </div>
+
+                    <p class="job-desc mt-2">
+                        Monitor mechanical erection, equipment installation, and ensure compliance with safety standards.
+                    </p>
+
+                    <div class="career-meta mt-3">
+                        <span><i class="fa-solid fa-location-dot"></i> Gazipur, Bangladesh</span>
+                        <span><i class="fa-solid fa-calendar"></i> Deadline: 18 Feb 2025</span>
+                    </div>
+
+                    <a href="#" class="apply-btn mt-3">VIEW DETAILS →</a>
+                </div>
+            </div>
+
+            <!-- Job 4 -->
+            <div class="col-md-6 mb-4 ftco-animate">
+                <div class="career-card p-4">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h4 class="job-title">Safety Officer (HSE)</h4>
+                        <!-- <span class="job-badge hse">Urgent</span> -->
+                    </div>
+
+                    <p class="job-desc mt-2">
+                        Ensure safety protocols on site, train staff, and enforce HSE standards across all project locations.
+                    </p>
+
+                    <div class="career-meta mt-3">
+                        <span><i class="fa-solid fa-location-dot"></i> Narayanganj, Bangladesh</span>
+                        <span><i class="fa-solid fa-calendar"></i> Deadline: 05 Feb 2025</span>
+                    </div>
+
+                    <a href="#" class="apply-btn mt-3">VIEW DETAILS →</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+        <section class="ftco-section">
+            <div style="background-color: #b7d7e1; height: 15px;"></div>
+		    <div style="background-color: #4f94b6; height: 15px;"></div>
+		    <div style="background-color: #365c94; height: 15px;"></div>
+		    <div style="background-color: #2e487d; height: 15px;"></div>
+        </section>
+        
+
+
+		<footer class="ftco-footer bg-bottom ftco-no-pt" style="background-image: url('images/bg-footer.png'); background-size: cover; background-repeat: no-repeat; background-position: center;">
+			<div class="container" style="padding-inline: 150px;">
+				<div class="row mb-2">
+					
+					<div class="col-md pt-5">
+						<div class="ftco-footer-widget pt-md-5 mb-4 ml-md-5">
+							<h2 class="ftco-heading-2 text-white" style="font-family: 'Anton', sans-serif; font-weight: 100; font-size: 16px;">DOWNLOADS</h2>
+							<ul class="list-unstyled">
+								<li><a href="#" class="py-1 d-block custom-lato text-white">Quality Management</a></li>
+								<li><a href="#" class="py-1 d-block custom-lato text-white">HSE Policy</a></li>
+								<li><a href="#" class="py-1 d-block custom-lato text-white">ISO Certificates</a></li>
+								<li><a href="#" class="py-1 d-block custom-lato text-white">Technic Portfolio</a></li>
+								<li><a href="#" class="py-1 d-block custom-lato text-white">List of Machinery & Equipment</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="col-md pt-5">
+						<div class="ftco-footer-widget pt-md-5 mb-4">
+							<h2 class="ftco-heading-2 text-white" style="font-family: 'Anton', sans-serif; font-weight: 100; font-size: 16px;">QUICK LINKS</h2>
+							<ul class="list-unstyled">
+								<li><a href="#" class="py-1 d-block custom-lato text-white">About Us</a></li>
+								<li><a href="#" class="py-1 d-block custom-lato text-white">Media Center</a></li>
+								<li><a href="#" class="py-1 d-block custom-lato text-white">Clients</a></li>
+								<li><a href="#" class="py-1 d-block custom-lato text-white">Career</a></li>
+								<li><a href="#" class="py-1 d-block custom-lato text-white">Recent Articles</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<div class="col-md pt-5">
+						<div class="ftco-footer-widget pt-md-5 mb-4">
+							<h2 class="ftco-heading-2 text-white" style="font-family: 'Anton', sans-serif; font-weight: 100; font-size: 16px;">CONTACT US</h2>
+							<p class="custom-lato text-white">Technic Construction Company Ltd.
+
+Head Office: House 221, Road 2,
+
+DOHS Baridhara, Dhaka 1206</p>
+							<h2 class="ftco-heading-2 text-white" style="font-family: 'Anton', sans-serif; font-weight: 100; font-size: 16px;">FOLLOW US SOCIALS</h2>
+							<ul class="ftco-footer-social list-unstyled float-md-left float-lft">
+								<li class="ftco-animate "><a href="#"><i class="fa-brands fa-linkedin fa-2x text-white"></i></a></li>
+								<li class="ftco-animate"><a href="#"><i class="fa-brands fa-square-facebook fa-2x text-white"></i></a></li>
+
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="text-center">
+					<img src="/images/logo-2.png" alt="logo" style="height: 60px; width: auto;">
+				</div>
+				
+			</div>
+			<div class="d-flex justify-content-between text-white px-3 py-1 mt-4" style="background-color: black; font-size: 0.8rem;">
+					<div>
+						<a class="text-white" href="#">Terms & Support</a>
+						<a class="ml-3 text-white" href="#">Privacy Policy</a>
+					</div>
+					<div>
+						Design & Developed by <a class="text-white" href="#" target="_blank">Bengal Software</a>
+					</div>
+			</div>
+		</footer>
+			
+			
+
+			<!-- loader -->
+			<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+			<script src="js/jquery.min.js"></script>
+			<script src="js/jquery-migrate-3.0.1.min.js"></script>
+			<script src="js/popper.min.js"></script>
+			<script src="js/bootstrap.min.js"></script>
+			<script src="js/jquery.easing.1.3.js"></script>
+			<script src="js/jquery.waypoints.min.js"></script>
+			<script src="js/jquery.stellar.min.js"></script>
+			<script src="js/owl.carousel.min.js"></script>
+			<script src="js/jquery.magnific-popup.min.js"></script>
+			<script src="js/jquery.animateNumber.min.js"></script>
+			<script src="js/bootstrap-datepicker.js"></script>
+			<script src="js/scrollax.min.js"></script>
+			<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+			<script src="js/google-map.js"></script>
+			<script src="js/main.js"></script>
+
+			<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+			<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const sliderTrack = document.querySelector('.slider-track');
+    const slides = document.querySelectorAll('.slide');
+    const prevButton = document.querySelector('.prev-slide');
+    const nextButton = document.querySelector('.next-slide');
+    const currentSlideSpan = document.querySelector('.current-slide-number');
+    const totalSlidesSpan = document.querySelector('.total-slides-number');
+
+    if (!sliderTrack || slides.length === 0 || !prevButton || !nextButton) {
+        console.error("Slider elements not found in the DOM.");
+        return;
+    }
+
+    let currentSlide = 0;
+    const totalSlides = slides.length;
+    const autoSlideInterval = 3500;
+
+    totalSlidesSpan.textContent = totalSlides;
+
+    const updateSlider = () => {
+        sliderTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+        currentSlideSpan.textContent = currentSlide + 1;
+    };
+
+    const nextSlide = () => {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        updateSlider();
+    };
+
+    const prevSlide = () => {
+        currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+        updateSlider();
+    };
+
+    // Auto sliding timer
+    let sliderTimer = setInterval(nextSlide, autoSlideInterval);
+
+    // Restart interval function
+    const restartAutoSlide = () => {
+        clearInterval(sliderTimer);
+        sliderTimer = setInterval(nextSlide, autoSlideInterval);
+    };
+
+    // Button Events
+    nextButton.addEventListener('click', () => {
+        restartAutoSlide();
+        nextSlide();
+    });
+
+    prevButton.addEventListener('click', () => {
+        restartAutoSlide();
+        prevSlide();
+    });
+
+    // ----------------------------
+    // ✅ Pause slider on hover
+    // ----------------------------
+    sliderTrack.addEventListener('mouseenter', () => {
+        clearInterval(sliderTimer);
+    });
+
+    sliderTrack.addEventListener('mouseleave', () => {
+        sliderTimer = setInterval(nextSlide, autoSlideInterval);
+    });
+
+    updateSlider();
+});
+
+
+			</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const sliders = document.querySelectorAll(".emotions-slider");
+
+    if (!sliders.length) return;
+
+    const list = [];
+
+    sliders.forEach((element) => {
+        const [slider, prevEl, nextEl, pagination] = [
+            element.querySelector(".swiper"),
+            element.querySelector(".slider-nav__item_prev"),
+            element.querySelector(".slider-nav__item_next"),
+            element.querySelector(".slider-pagination")
+        ];
+
+        list.push(
+            new Swiper(slider, {
+                slidesPerView: "auto",
+                spaceBetween: 20,
+                speed: 600,
+                observer: true,
+                watchOverflow: true,
+                watchSlidesProgress: true,
+                centeredSlides: true,
+                
+                // ⭐ ADDED: Enables continuous looping
+                loop: true, 
+                
+                // ⭐ REMOVED/OPTIONAL: 'initialSlide: 1' is typically removed when 'loop: true' is used.
+                // initialSlide: 1, 
+                
+                autoplay: {
+                    delay: 4500, 
+                    disableOnInteraction: false, 
+                },
+
+                navigation: { nextEl, prevEl, disabledClass: "disabled" },
+                pagination: {
+                    el: pagination,
+                    type: "bullets",
+                    modifierClass: "slider-pagination",
+                    bulletClass: "slider-pagination__item",
+                    bulletActiveClass: "active",
+                    clickable: true
+                },
+                breakpoints: {
+                    768: { spaceBetween: 40 }
+                }
+            })
+        );
+    });
+});
+</script>
+			
+		</body>
+		</html>
